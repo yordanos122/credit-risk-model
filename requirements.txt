@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+mlflow
+pytest
+fastapi
+uvicorn
+joblib
+flake8
+black
+joblib
+
